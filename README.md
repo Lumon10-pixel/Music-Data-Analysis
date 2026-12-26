@@ -126,3 +126,13 @@ Conclusion
 This project provided practical experience in data cleaning, exploratory data analysis, and data visualization using Python.
 
 It also highlighted the importance of investigating data quality and making evidence-based decisions before interpreting analytical results.
+
+Data Availability
+
+The original dataset was provided as part of an educational project. Due to the platform's terms and conditions, the dataset files are not included in this public repository.
+
+The analysis scripts, documentation, and visualizations are provided to demonstrate the data analysis process and findings.
+
+
+
+
